@@ -15,7 +15,7 @@ export default defineConfig({
       {
         text: 'Examples',
         items: [
-          { text: 'Ruby', link: '/ruby' },
+          { text: 'OOPs', link: '/oops' },
           { text: 'Operating System', link: '/operating_system' }
         ]
       }

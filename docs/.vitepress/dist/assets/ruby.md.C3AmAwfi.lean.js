@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as r}from"./chunks/framework.Cd-3tpCq.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"ruby.md","filePath":"ruby.md"}'),a={name:"ruby.md"};function o(s,c,n,p,_,d){return r(),t("div")}const f=e(a,[["render",o]]);export{m as __pageData,f as default};
