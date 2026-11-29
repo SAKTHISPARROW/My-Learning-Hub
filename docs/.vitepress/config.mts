@@ -13,10 +13,11 @@ export default defineConfig({
 
     sidebar: [
       {
-        text: 'Examples',
+        text: 'Core Concepts',
         items: [
           { text: 'OOPs', link: '/oops' },
-          { text: 'Operating System', link: '/operating_system' }
+          { text: 'Operating System', link: '/operating_system' },
+          { text: 'Time & Space Complexity', link: '/time-and-space-complexity' }
         ]
       }
     ],
