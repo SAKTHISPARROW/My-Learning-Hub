@@ -1,25 +1,26 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
   name: "My Learning Hub"
-  text: "A personal knowledge base documenting my learnings in OOPs, DSA, system design, and more"
-  tagline: My great project tagline
+  text: "A personal knowledge base documenting my learnings"
+  tagline: "Organized technical notes for quick reference and deep learning."
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Start Learning
+      link: /time-and-space-complexity
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: 🧠 Fundamentals
+    details: Core concepts including OOPs, Operating Systems, and Time & Space Complexity.
+    link: /fundamentals
+  - title: 🏗️ System Design
+    details: Principles for designing scalable, reliable, and efficient software systems.
+    link: /system-design-hub
+  - title: 📝 Dev Journal
+    details: Ongoing documentation of my software engineering learning journey.
+    link: /oops
+  - title: 🚀 Productivity
+    details: Tools and workflows to boost my development velocity.
+    link: /time-and-space-complexity
 ---
-
